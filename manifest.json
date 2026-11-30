@@ -1,0 +1,74 @@
+{
+ "images": [
+  "story_70.mp4",
+  "story_71.mp4",
+  "story_72.mp4",
+  "story_73.mp4",
+  "story_74.mp4",
+  "story_75.mp4",
+  "story_76.mp4",
+  "story_77.mp4",
+  "story_78.mp4",
+  "story_79.mp4",
+  "story_80.mp4",
+  "story_81.mp4",
+  "story_82.mp4",
+  "story_83.mp4",
+  "story_84.mp4",
+  "story_85.mp4",
+  "story_86.mp4",
+  "story_87.mp4",
+  "story_55.mp4",
+  "story_56.mp4",
+  "story_57.mp4",
+  "story_58.mp4",
+  "story_59.mp4",
+  "story_60.mp4",
+  "story_61.mp4",
+  "story_62.mp4",
+  "story_63.mp4",
+  "story_64.mp4",
+  "story_65.mp4",
+  "story_66.mp4",
+  "story_67.mp4",
+  "story_68.mp4",
+  "story_69.mp4"
+ ],
+ "overrides": [
+  {
+   "date": "2026-11-18",
+   "slot_jst": 19,
+   "file": "aramasa1125_1118.jpg"
+  },
+  {
+   "date": "2026-11-18",
+   "slot_jst": 22,
+   "file": "aramasa1125_1118.jpg"
+  },
+  {
+   "date": "2026-11-20",
+   "slot_jst": 19,
+   "file": "aramasa1125_1120.jpg"
+  },
+  {
+   "date": "2026-11-20",
+   "slot_jst": 22,
+   "file": "aramasa1125_1120.jpg"
+  },
+  {
+   "date": "2026-11-22",
+   "slot_jst": 19,
+   "file": "aramasa1125_1122.jpg"
+  },
+  {
+   "date": "2026-11-22",
+   "slot_jst": 22,
+   "file": "aramasa1125_1122.jpg"
+  },
+  {
+   "date": "2026-11-29",
+   "slot_jst": 14,
+   "file": "hiru1129.mp4"
+  }
+ ]
+}
