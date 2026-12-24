@@ -237,18 +237,28 @@
   },
   {
    "date": "2026-12-24",
-   "slot_jst": 18,
+   "slot_jst": 17,
+   "file": "xmas1225_xmastype.jpg"
+  },
+  {
+   "date": "2026-12-24",
+   "slot_jst": 19,
    "file": "xmas1224.jpg"
   },
   {
    "date": "2026-12-25",
    "slot_jst": 15,
-   "file": "xmas1225.jpg"
+   "file": "xmas1225_xmastype.jpg"
   },
   {
    "date": "2026-12-25",
-   "slot_jst": 18,
-   "file": "xmas1225.jpg"
+   "slot_jst": 17,
+   "file": "xmas1225_xmastype.jpg"
+  },
+  {
+   "date": "2026-12-25",
+   "slot_jst": 19,
+   "file": "xmas1225_xmastype.jpg"
   }
  ]
 }
