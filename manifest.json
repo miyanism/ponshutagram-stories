@@ -259,6 +259,26 @@
    "date": "2026-12-25",
    "slot_jst": 19,
    "file": "xmas1225_voice_for1225.mp4"
+  },
+  {
+   "date": "2026-12-24",
+   "slot_jst": 20,
+   "file": "xmas1225_voice_for1224.mp4"
+  },
+  {
+   "date": "2026-12-24",
+   "slot_jst": 22,
+   "file": "xmas1224_voice.mp4"
+  },
+  {
+   "date": "2026-12-25",
+   "slot_jst": 20,
+   "file": "xmas1225_voice_for1225.mp4"
+  },
+  {
+   "date": "2026-12-25",
+   "slot_jst": 22,
+   "file": "xmas1225_voice_for1225.mp4"
   }
  ]
 }
