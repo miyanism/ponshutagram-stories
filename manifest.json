@@ -279,6 +279,26 @@
    "date": "2026-12-25",
    "slot_jst": 22,
    "file": "xmas1225_voice_for1225.mp4"
+  },
+  {
+   "date": "2026-12-30",
+   "slot_jst": 14,
+   "file": "rare1230_feed.mp4"
+  },
+  {
+   "date": "2026-12-30",
+   "slot_jst": 16,
+   "file": "rare1230_feed.mp4"
+  },
+  {
+   "date": "2026-12-30",
+   "slot_jst": 18,
+   "file": "rare1230_feed.mp4"
+  },
+  {
+   "date": "2026-12-30",
+   "slot_jst": 20,
+   "file": "rare1230_feed.mp4"
   }
  ]
 }
